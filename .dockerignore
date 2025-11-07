@@ -1,0 +1,11 @@
+# Root .dockerignore (if needed)
+.git
+.gitignore
+*.md
+node_modules
+.env
+.DS_Store
+coverage
+__tests__
+*.log
+
